@@ -1,0 +1,1 @@
+I built a small C++ program that reads the supplied point list, fits a Catmull–Rom curve through it, and creates a textured ribbon with an adjustable width. I included the source code, sample inputs, and a screenshot of the rendered result so the project can be built and run locally.
